@@ -62,7 +62,7 @@ A computer vision-based traffic monitoring platform with vehicle detection, trac
 
 **Contributor — LangGraph Starter Kit**
 
-Five merged pull requests demonstrating contributions to an existing TypeScript/Fastify codebase.
+Six merged pull requests demonstrating contributions to an existing TypeScript/Fastify codebase.
 
 | PR | Contribution |
 |---|---|
